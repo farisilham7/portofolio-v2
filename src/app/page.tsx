@@ -393,8 +393,7 @@ export default function Home() {
 
           <footer className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-zinc-500 sm:flex-row">
             <p className="font-mono">
-              &copy; {new Date().getFullYear()} {PROFILE.name}. Built with
-              Next.js &amp; Framer Motion.
+            &copy; 2026 {PROFILE.name}. Built with Next.js &amp; Framer Motion.
             </p>
             <div className="flex items-center gap-4 font-mono">
               <a
